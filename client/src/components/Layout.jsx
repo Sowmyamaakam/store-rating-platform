@@ -71,7 +71,7 @@ export function Layout({ children, title, description, action }) {
             <Menu size={21} />
           </button>
           <div className="page-heading">
-            <p>{location.pathname.startsWith("/admin") ? <><ShieldCheck size={14} /> Administration</> : "RateHub"}</p>
+            <p>{location.pathname.startsWith("/admin") ? <><ShieldCheck size={14} /> Administration</> : "StoreRate"}</p>
             <h1>{title}</h1>
             {description && <span>{description}</span>}
           </div>
